@@ -1,0 +1,25 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Environment & secrets
+.env
+.env.*
+
+# Foto meteran, arsip, & file hasil (mencegah PII pelanggan terunggah ke GitHub)
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.webp
+*.zip
+*.zip.*
+*.7z
+*.7z.*
+*.rar
+*.csv
+*.xlsx
