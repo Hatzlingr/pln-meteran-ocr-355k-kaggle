@@ -215,7 +215,7 @@ def ekstrak_tahun_dari_ocr(
 ) -> HasilDeteksi:
     """Ekstrak tahun produksi beserta tingkat kepercayaan gabungan (OCR + aturan)."""
     teks_full, segmen_posisi = saring_teks_overlay(hasil_ocr, tinggi_gambar)
-    teks_ringkas = teks_full[:250]
+    teks_ringkas = teks_full
 
     if not teks_full:
         return HasilDeteksi(
